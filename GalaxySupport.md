@@ -8,4 +8,6 @@ Email: qaw278@protonmail.com
 
 Tel  : +8618255090121
 
-Besides, this is our Privacy Policy website.
+Besides, this is our [Privacy Policy] website.
+
+(https://github.com/duanduiluanis/AppSupport/wiki/GalaxyBattlePrivacyPolicy)https://github.com/duanduiluanis/AppSupport/wiki/GalaxyBattlePrivacyPolicy
