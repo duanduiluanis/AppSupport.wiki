@@ -6,6 +6,6 @@ The player has three lives, the game tracks high score and doing well unlocks ve
 
 If you have any problems, please contact us.
 
-Email:lr56qj@163.com
+Email:ppur657556@sina.com
 
-Tel  :+15067002107
+Tel  :+14849302608
